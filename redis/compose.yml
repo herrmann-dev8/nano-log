@@ -4,3 +4,4 @@ services:
     ports:
       - '6379:6379'
     command: redis-server --appendonly yes
+# idle_ttl_sec_13: 538
